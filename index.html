@@ -1,0 +1,343 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tableau</title>
+</head>
+<section id="acceuil">
+
+    <body style="font-family: Arial, sans-serif; line-height: 1.6; text-align: center; background-color: #75cde1;">
+        <header style="background-color: #f0f0f0; padding: 20px; border-bottom: 2px solid #ccc;">
+            <h1>Bienvenue sur Ti Boutik</h1>
+            <img src="logo.png" alt="Logo">
+            <table style="width: 100%; text-align: center; border-collapse: collapse;">
+                <tr style="background-color:#dd6703;">
+                    <th><a href="#acceuil">Acceuil</a></th>
+                    <th><a href="#gallerie">Gallerie</a></th>
+                    <th><a href="#contact">Contact</a></th>
+                </tr>
+            </table>
+</section>
+</header>
+<hr>
+<h3><u>Exercise avec les Tableaux</u></h3>
+<p>Voici un exemple de tableau HTML représentant une sélection de pays d’Amérique latine avec leurs capitales, <br>
+    langues officielles, monnaies, superficies, populations et dates d’indépendance.</p>
+<center>
+    <table>
+        <thead>
+            <table border="5" cellpadding="5" cellspacing="0"
+                style="width: 75%; text-align: center; background-color: #ccc;">
+                <thead>
+                    <tr>
+                        <th>Pays</th>
+                        <th>Capitale</th>
+                        <th>Langue</th>
+                        <th>Monnaie</th>
+                        <th>Superficie (km²)</th>
+                        <th>Population</th>
+                        <th>Date d'indépendance</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Argentine <img src="argentine.png" width="30" height="40" alt="flag"></td>
+                        <td>Buenos Aires</td>
+                        <td>Espagnol</td>
+                        <td>Peso argentin</td>
+                        <td>2 780 400</td>
+                        <td>~45 millions</td>
+                        <td>9 juillet 1816</td>
+                    </tr>
+                    <tr>
+                        <td>Brésil <img src="bresil.png" width="30" height="40" alt="flag"></td>
+                        <td>Brasília</td>
+                        <td>Portugais</td>
+                        <td>Real</td>
+                        <td>8 515 767</td>
+                        <td>~214 millions</td>
+                        <td>7 septembre 1822</td>
+                    </tr>
+                    <tr>
+                        <td>Chili <img src="chilie.png" width="30" height="40" alt="flag"></td>
+                        <td>Santiago</td>
+                        <td>Espagnol</td>
+                        <td>Peso chilien</td>
+                        <td>756 102</td>
+                        <td>~19 millions</td>
+                        <td>18 septembre 1810</td>
+                    </tr>
+                    <tr>
+                        <td>Colombie <img src="colombie.png" width="30" height="40" alt="flag"></td>
+                        <td>Bogotá</td>
+                        <td>Espagnol</td>
+                        <td>Peso colombien</td>
+                        <td>1 141 748</td>
+                        <td>~52 millions</td>
+                        <td>20 juillet 1810</td>
+                    </tr>
+                    <tr>
+                        <td>Mexique <img src="mexique.png" width="30" height="40" alt="flag"></td>
+                        <td>Mexico</td>
+                        <td>Espagnol</td>
+                        <td>Peso mexicain</td>
+                        <td>1 964 375</td>
+                        <td>~126 millions</td>
+                        <td>16 septembre 1810</td>
+                    </tr>
+                    <tr>
+                        <td>Haïti <img src="haiti.png" width="30" height="40" alt="flag"></td>
+                        <td>Port-au-Prince</td>
+                        <td>Français, créole haïtien</td>
+                        <td>Gourde</td>
+                        <td>27 750</td>
+                        <td>~11 millions</td>
+                        <td>1er janvier 1804</td>
+                    </tr>
+                    <tr>
+                        <td>Uruguay <img src="uruguay.png" width="30" height="40" alt="flag"></td>
+                        <td>Montevideo</td>
+                        <td>Espagnol</td>
+                        <td>Peso uruguayen</td>
+                        <td>176 215</td>
+                        <td>~3,5 millions</td>
+                        <td>25 août 1825</td>
+                    </tr>
+                    <tr>
+                        <td>Bolivie <img src="bolivie.png" width="30" height="40" alt="flag"></td>
+                        <td>La Paz</td>
+                        <td>Espagnol</td>
+                        <td>Boliviano</td>
+                        <td> 1 098 580 km²</td>
+                        <td>12,4 millions</td>
+                        <td>6 août 1825</td>
+                    </tr>
+                    <td>Pérou <img src="Pérou.png" width="30" height="40" alt="flag"></td>
+                    <td>Lima</td>
+                    <td>Espagnol</td>
+                    <td>Sol</td>
+                    <td>1 285 216 km²</td>
+                    <td>34 millions</td>
+                    <td>28 juillet 1821</td>
+                    </tr>
+                </tbody>
+            </table>
+</center>
+<br>
+<br>
+<p><u>La balise <b>table</b> en HTML permet de créer des tableaux structurés.
+        <br> Voici une liste des principaux attributs que vous pouvez utiliser avec cette balise</u></p>
+<h3><u>Attributs de la balise <b>table</b></u></h3>
+<center>
+    <table border="5" cellpadding="5" cellspacing="0" style="width: 50%; text-align: left; background-color: #ccc;">
+        <thead>
+            <tr>
+                <th>Attribut</th>
+                <th>Description</th>
+            </tr>
+        </thead>
+        <thead>
+            <tr>
+                <td>border</td>
+                <td>Définit la largeur de la bordure du tableau (ex. border="1").</td>
+            </tr>
+            <tr>
+                <td>cellpadding</td>
+                <td>Définit l'espace entre le contenu des cellules et leurs bordures (ex. cellpadding="5").</td>
+            </tr>
+            <tr>
+                <td>cellspacing</td>
+                <td>Définit l'espace entre les cellules du tableau (ex. cellspacing="0").</td>
+            </tr>
+            <tr>
+                <td>width</td>
+                <td>Définit la largeur du tableau (ex. width="100%").</td>
+            </tr>
+            <tr>
+                <td>height</td>
+                <td>Définit la hauteur du tableau (ex. height="200px").</td>
+            </tr>
+            <tr>
+                <td>align</td>
+                <td>Définit l'alignement du tableau (ex. align="center").</td>
+            </tr>
+            <tr>
+                <td>bgcolor</td>
+                <td>Définit la couleur de fond du tableau (ex. bgcolor="#f0f0f0").</td>
+            </tr>
+            <tr>
+                <td>caption</td>
+                <td>Ajoute un titre au tableau (ex. &lt;caption&gt;Titre du tableau&lt;/caption&gt;).</td>
+            </tr>
+            <tr>
+                <td>summary</td>
+                <td>Fournit un résumé du tableau pour les utilisateurs de lecteurs d'écran (ex. summary="Résumé du
+                    tableau").</td>
+            </tr>
+            <tr>
+                <td>style</td>
+                <td>Permet d'appliquer des styles CSS au tableau (ex. style="border-collapse: collapse;").</td>
+            </tr>
+        </thead>
+    </table>
+</center>
+<br>
+<br>
+<center>
+    <table border="5" cellpadding="3" cellspacing="0" style="width: 20%; text-align: center;">
+        <tr style="background-color: red;">
+            <td><b><u>Note Important</u></b></td>
+        </tr>
+    </table>
+</center>
+<p> Pour afficher une balise HTML comme exemple sur ton site — par exemple &lt;form &gt; ou &lt;caption&gt; — sans
+    qu’elle soit interprétée <br>par le navigateur, tu dois l’échapper pour qu’elle soit vue comme du texte brut et non
+    comme du code HTML.</p>
+
+<h2>✅ Méthode 1 : Utiliser les entités HTML</h2>
+
+<p>Voici comment vous pouvez afficher une balise sans qu’elle s’exécute</p>
+<center>
+    <table border="5" cellpadding="5" cellspacing="0"
+        style="width: 20%; text-align: left; background-color: blanchedalmond;">
+        <tr>
+            <td> &lt;caption&gt;Ceci est un exemple&lt;/caption&gt;
+            </td>
+        </tr>
+    </table>
+    <table border="5" cellpadding="5" cellspacing="0"
+        style="width: 20%; text-align: left; background-color: blanchedalmond;">
+        <p>🔹 Résultat affiché sur le site :
+            <caption>Ceci est un exemple</caption>
+        </p>
+        <tr>
+            <td>&lt;caption&gt;Ceci est un exemple&lt;/caption&gt;</td>
+        </tr>
+    </table>
+</center>
+<h2>✅ Méthode 2 : Utiliser la balise &lt;code&gt; ou &lt;pre&gt;
+    <p>Pour montrer du code dans un style plus clair :</p>
+    <center>
+        <table border="5" cellpadding="5" cellspacing="0"
+            style="width: 20%; text-align: left; background-color: blanchedalmond;">
+            <tr>
+                <td>
+                    <pre>&lt;form action="traitement.php"&gt;&lt;input type="text" name="nom"&gt;&lt;/form&gt;</pre>
+                </td>
+            </tr>
+        </table>
+    </center>
+    <br><br>
+    <section id="gallerie">
+        <center>
+            <h1>
+                <u>Gallerie</u>
+            </h1>
+            <p><u>Photo des aeroport des capitales des pays latinaux du premier tableau</u></p>
+            <center>
+                <table cellspacing="10" cellpadding="5" style="width: 65%; text-align: center;">
+                    <tr>
+                        <th>Aéroport de Buenos Aires</th>
+                        <th>Aéroport de Brasília</th>
+                        <th>Aéroport de Santiago</th>
+                    </tr>
+                </table>
+
+                <table>
+                    <tbody>
+                        <tr>
+                            <td><img src="BuenosAires.png" width="300" height="200" alt="Aéroport de Buenos Aires"></td>
+                            <td><img src="Brasília.png" width="300" height="200" alt="Aéroport de Brasília"></td>
+                            <td><img src="santiago.png" width="300" height="200" alt="Aéroport de Santiago"></td>
+                        </tr>
+                        </tr>
+                </table>
+                <table>
+                    <tr>
+                        <thead>
+                            <th>Aéroport de Bogotá</th>
+                            <th>Aéroport de Mexico</th>
+                            <th>Aéroport de Port-au-Prince</th>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><img src="bogota.png" width="300" height="200" alt="Aéroport de Bogotá"></td>
+                                <td><img src="Mexico.png" width="300" height="200" alt="Aéroport de Mexico"></td>
+                                <td><img src="Port-au-Prince.png" width="300" height="200"
+                                        alt="Aéroport de Port-au-Prince"></td>
+                            </tr>
+                    </tr>
+                    <table>
+                        <tr>
+                            <thead>
+                                <th>Aéroport de Montevideo</th>
+                                <th>Aéroport de La Paz</th>
+                                <th>Aéroport de Lima</th>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><img src="Montevideo.png" width="300" height="200" alt="Aéroport de Montevideo">
+                                    </td>
+                                    <td><img src="LaPaz.png" width="300" height="200" alt="Aéroport de La Paz"></td>
+                                    <td><img src="Lima.png" width="300" height="200" alt="Aéroport de Lima"></td>
+                                </tr>
+                        </tr>
+                    </table>
+                </table>
+            </center>
+</h2>
+</section>
+
+<h4> <u>Visual Studio Code (VS Code) propose plusieurs façons d’organiser automatiquement
+        <br>
+        ton code pour le rendre plus lisible et bien indenté. Voici les méthodes les plus efficaces :
+    </u>
+</h4>
+<p>
+    ⚙️ 1. Utiliser le raccourci de formatage automatique
+    Tu peux formater ton fichier entier avec un simple raccourci clavier :
+    <br>
+    Windows/Linux : Shift + Alt + F
+
+    Mac : Shift + Option + F
+
+    Cela reformate ton code selon les règles du langage utilisé (HTML, CSS, JavaScript, etc.).
+    <br>
+    🧩 2. Activer le formatage automatique à l’enregistrement
+    Pour que VS Code reformate ton 
+    <br>
+    code à chaque fois que tu sauvegardes :
+
+    Va dans Fichier > Préférences > Paramètres (ou Ctrl + ,)
+
+    <br>
+    Recherche: Format On Save
+
+    Coche Editor: Format On Save
+
+    Résultat : chaque fois que tu fais Ctrl + S, ton code est automatiquement réorganisé.
+</p>
+<a href="#" class="scroll-to-top" title="Retour en haut">&#8679;</a>
+</body>
+<hr>
+<hr>
+<footer border="5" cellpadding="5" cellspacing="0" style="width: 100%; text-align: center; background-color: #f0f0f0;">
+    <br></br>
+
+    <section id="contact">
+        <center><u>Contactez Nous</u></center>
+    </section>
+    <h5>
+        <a> Whatsapp: +(509)4703-2353 <img src="Whatsapp.png" width=25" height="25" alt="logo">
+            <p>Mail: ephraim509@gmail.com<img src="Mail.png" width="25" height="25" alt="logo"></p>
+            </li>
+        </a>
+    </h5>
+    <p>&copy; 2025 Sit Mwen. Tout dwa rezève.</p>
+    <p>
+        <a href="#">Politik Konfidansyalite</a> |
+    </p>
+</footer>
+
+</html>
